@@ -1,0 +1,37 @@
+.navbar{
+    background-color: #0491ef;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    height: 300px;
+    width: 100%;
+}
+.navbar a{
+    color: white;
+    text-decoration: none;
+    font-size: 80px;
+    margin: 0 15px;
+    padding: 10px 20px;
+}
+.navbar ul {
+    display: flex;
+    font-size: larger;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+}
+.about a{
+    font-display: auto;
+    font-size: 100px;
+    color: black;
+    text-decoration: none;
+    font-size: 100px;
+
+    
+}
+.about p{
+    display:;
+    font-size: 100px;
+    color: black;
+}
